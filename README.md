@@ -1,13 +1,13 @@
 
-# ☕ Java Constructors — Complete Lecture README
+# ☕ Java Constructors 
 
-## 📘 Course: Object-Oriented Programming in Java
-## 📍 Topic: Constructors in Java
+## Course: Object-Oriented Programming in Java
+##  Topic: Constructors in Java
 
 
 ---
 
-## 📌 Introduction
+##  Introduction
 
 A **constructor** in Java is a special member of a class that is automatically executed when an object is created. Its main purpose is to **initialize the data members of the class**.
 
@@ -15,7 +15,7 @@ Constructors ensure objects start with valid and meaningful data.
 
 ---
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 After completing this lecture, students will be able to:
 
@@ -28,7 +28,7 @@ After completing this lecture, students will be able to:
 
 ---
 
-## 📌 What is a Constructor?
+##  What is a Constructor?
 
 A constructor is:
 
@@ -44,7 +44,7 @@ A constructor is:
 
 ---
 
-## 📌 Basic Constructor Example
+##  Basic Constructor Example
 
 ```java
 class Student {
@@ -66,7 +66,7 @@ Constructor executed
 
 ---
 
-## 📌 Types of Constructors in Java
+##  Types of Constructors in Java
 
 Java commonly uses four constructor types:
 
@@ -99,7 +99,7 @@ class Student {
 
 ---
 
-## ✅ 2. Parameterized Constructor
+##  2. Parameterized Constructor
 
 Used when user wants to initialize variables with custom values.
 
@@ -132,7 +132,7 @@ Rahul - 101
 
 ---
 
-## ✅ 3. Copy Constructor
+##  3. Copy Constructor
 
 Copies values from another object.
 
@@ -165,7 +165,7 @@ class Student {
 
 ---
 
-## ✅ 4. Private Constructor
+##  4. Private Constructor
 
 A private constructor prevents object creation outside the class.
 
@@ -194,7 +194,7 @@ class Main {
 
 ---
 
-## 📌 Constructor Overloading
+##  Constructor Overloading
 
 Multiple constructors in the same class with different parameters.
 
@@ -224,7 +224,7 @@ class Student {
 
 ---
 
-## 📌 Constructor vs Method
+##  Constructor vs Method
 
 | Constructor | Method |
 |-------------|--------|
@@ -235,7 +235,7 @@ class Student {
 
 ---
 
-## 📌 `this` Keyword
+##  `this` Keyword
 
 Refers to the current object.
 
@@ -248,7 +248,7 @@ this.name = name;
 
 ---
 
-## 📌 Common Student Mistakes
+##  Common Student Mistakes
 
 - Writing return type in constructor
 - Name not matching class name
