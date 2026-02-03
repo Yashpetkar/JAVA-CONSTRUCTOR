@@ -181,7 +181,7 @@ class Utility {
     private Utility() {}
 
     static void showMessage() {
-        System.out.println("Utility method called");
+        System.out.println("Ash called Utility method called");
     }
 }
 
@@ -215,8 +215,8 @@ class Student {
     }
 
     public static void main(String[] args) {
-        new Student("Amit");
-        new Student("Amit", 20);
+        new Student("Ash");
+        new Student("Ash", 20);
         new Student(101);
     }
 }
@@ -414,9 +414,9 @@ class Student {
 
         Student[] s = new Student[3];
 
-        s[0] = new Student("Amit", 1);
-        s[1] = new Student("Neha", 2);
-        s[2] = new Student("Rahul", 3);
+        s[0] = new Student("Ash", 1);
+        s[1] = new Student("Raj", 2);
+        s[2] = new Student("Yash", 3);
 
         for (int i = 0; i < s.length; i++) {
             s[i].display();
@@ -467,7 +467,7 @@ class Student {
 
     public static void main(String[] args) {
 
-        Student s1 = new Student("Riya", 70);
+        Student s1 = new Student("Ash", 90);
 
         s1.updateMarks(s1);
         s1.display();
@@ -477,7 +477,7 @@ class Student {
 
 Output:
 ```
-Riya - 80
+Ash - 100
 ```
 
 ---
