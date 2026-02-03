@@ -316,6 +316,262 @@ Bonus:
 
 ---
 
+# ☕ Java OOP Concepts — Method Overloading, Array of Objects, Passing Objects, Returning Objects
+
+
+
+---
+
+# 📌 Introduction
+
+In Object-Oriented Programming, objects can interact with methods and other objects in various ways. This lecture covers important Java concepts:
+
+1. Method Overloading
+2. Array of Objects
+3. Passing Objects to Methods
+4. Returning Objects from Methods
+
+These concepts are essential for building real-world Java applications.
+
+---
+
+# 📌 1. Method Overloading
+
+## Definition
+Method Overloading allows multiple methods in the same class with the **same name but different parameter lists**.
+
+It is an example of **compile-time polymorphism**.
+
+---
+
+## Rules of Method Overloading
+
+Methods must differ in:
+
+- Number of parameters
+- Type of parameters
+- Order of parameters
+
+Changing only the return type is NOT allowed.
+
+---
+
+## Example Program
+
+```java
+class Calculator {
+
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    double add(double a, double b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+
+        System.out.println(c.add(2, 3));
+        System.out.println(c.add(2, 3, 4));
+        System.out.println(c.add(2.5, 3.5));
+    }
+}
+```
+
+---
+
+# 📌 2. Array of Objects
+
+## Definition
+An array of objects stores multiple objects of the same class.
+
+Instead of storing primitive values, it stores object references.
+
+---
+
+## Example Program
+
+```java
+class Student {
+    String name;
+    int roll;
+
+    Student(String name, int roll) {
+        this.name = name;
+        this.roll = roll;
+    }
+
+    void display() {
+        System.out.println(name + " - " + roll);
+    }
+
+    public static void main(String[] args) {
+
+        Student[] s = new Student[3];
+
+        s[0] = new Student("Amit", 1);
+        s[1] = new Student("Neha", 2);
+        s[2] = new Student("Rahul", 3);
+
+        for (int i = 0; i < s.length; i++) {
+            s[i].display();
+        }
+    }
+}
+```
+
+---
+
+## Memory Concept
+```
+Student[] → references → Student Objects
+```
+
+Each array element stores object references.
+
+---
+
+# 📌 3. Passing Objects to Methods
+
+## Definition
+An object can be passed as a parameter to another method.
+
+Changes made inside the method affect the original object because references are passed.
+
+---
+
+## Example Program
+
+```java
+class Student {
+    String name;
+    int marks;
+
+    Student(String name, int marks) {
+        this.name = name;
+        this.marks = marks;
+    }
+
+    void updateMarks(Student s) {
+        s.marks += 10;
+    }
+
+    void display() {
+        System.out.println(name + " - " + marks);
+    }
+
+    public static void main(String[] args) {
+
+        Student s1 = new Student("Riya", 70);
+
+        s1.updateMarks(s1);
+        s1.display();
+    }
+}
+```
+
+Output:
+```
+Riya - 80
+```
+
+---
+
+# 📌 4. Returning Objects from Methods
+
+## Definition
+A method can create and return an object.
+
+This is commonly used in factory methods and object creation logic.
+
+---
+
+## Example Program
+
+```java
+class Student {
+    String name;
+    int marks;
+
+    Student(String name, int marks) {
+        this.name = name;
+        this.marks = marks;
+    }
+
+    static Student createStudent() {
+        Student s = new Student("Amit", 85);
+        return s;
+    }
+
+    void display() {
+        System.out.println(name + " - " + marks);
+    }
+
+    public static void main(String[] args) {
+
+        Student s1 = createStudent();
+        s1.display();
+    }
+}
+```
+
+---
+
+# 📌 Concept Summary Table
+
+| Concept | Purpose |
+|----------|---------|
+| Method Overloading | Multiple methods with same name |
+| Array of Objects | Store multiple objects |
+| Passing Objects | Share object data |
+| Returning Objects | Create & return objects |
+
+---
+
+# 🧪 Practice Exercises
+
+## Exercise 1
+Create class Product and overload method `calculatePrice()`.
+
+## Exercise 2
+Create array of Employee objects and display them.
+
+## Exercise 3
+Pass Student object to method to update marks.
+
+## Exercise 4
+Return Employee object from method.
+
+---
+
+# 📌 Mini Quiz
+
+1. What is method overloading?
+2. Can objects be stored in arrays?
+3. What happens when object is passed to method?
+4. Can a method return an object?
+
+---
+
+# 📌 Lecture Summary
+
+✔ Overloading improves readability  
+✔ Arrays can store objects  
+✔ Objects passed by reference  
+✔ Methods can return objects  
+
+---
+
+
+---
+
+
+
 ## ⭐ End of Lecture
 
 Happy Coding & Keep Practicing Java!
