@@ -504,7 +504,7 @@ class Student {
     }
 
     static Student createStudent() {
-        Student s = new Student("Amit", 85);
+        Student s = new Student("Ash", 85);
         return s;
     }
 
