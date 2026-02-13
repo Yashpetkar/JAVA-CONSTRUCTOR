@@ -572,6 +572,7 @@ a default value. Provide two overloaded member functions called print( ): one th
 simply prints the message stored in the object, and one that takes a string argument, which it prints in addition
 to the internal message. Also write  function/METHOD which will display the message by accessing private
 member directly
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aaeef1eb-1cb4-4d02-9f34-31c3f242f751" />
 
 
 ---
