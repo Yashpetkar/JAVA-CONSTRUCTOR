@@ -566,6 +566,12 @@ Return Employee object from method.
 ✔ Methods can return objects  
 
 ---
+ Problem Statement:
+Create a class Message a private member of type string. Provide a constructor that takes a single string with
+a default value. Provide two overloaded member functions called print( ): one that takes no arguments and
+simply prints the message stored in the object, and one that takes a string argument, which it prints in addition
+to the internal message. Also write  function/METHOD which will display the message by accessing private
+member directly
 
 
 ---
